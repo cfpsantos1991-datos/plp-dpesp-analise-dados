@@ -48,13 +48,6 @@ Colunas do arquivo, separadas por `|`:
 - `vd_at`: atendimentos em violência doméstica e familiar;
 - `vd_tot`: atendimentos e atos em violência doméstica e familiar.
 
-## Principais decisões de método
-
-- **Presença de unidade:** considera-se que um município tem unidade da Defensoria no ano quando ela registrou pelo menos 50 atendimentos (cíveis mais violência doméstica). A regra descarta lançamentos residuais.
-- **Capital:** as unidades da capital são somadas no município de São Paulo.
-- **Exclusões:** núcleos especializados e setores administrativos ficam fora da contagem.
-- **Eventos:** o Seminário 25 anos e os Encontros sobre Desaparecimento são eventos, não cursos, e ficam fora das análises de oferta.
-- **Mudança de sistema em 2024:** os anuários de 2024 e 2025 foram gerados por outro sistema, e os volumes não são comparáveis com os anos anteriores. Por isso a série usa só a presença da unidade, e os volumes aparecem apenas para 2025.
 
 ## Licença
 
